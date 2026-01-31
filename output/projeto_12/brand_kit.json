@@ -1,0 +1,15 @@
+{
+  "cores": [
+    {"nome": "primaria", "hex": "#D2691E", "uso": "Botões de compra, destaques de lucro e chamadas para ação, evoca chocolate gourmet e urgência para conversão"},
+    {"nome": "secundaria", "hex": "#8B4513", "uso": "Detalhes de receitas, bordas e ícones, tons terrosos quentes para sensação caseira e apetite"},
+    {"nome": "fundo", "hex": "#FFF8F0", "uso": "Fundo principal de páginas e cards, creme claro para legibilidade mobile e vibe acolhedora de cozinha"},
+    {"nome": "texto", "hex": "#2F1B14", "uso": "Títulos, corpo de texto e preços, marrom escuro alto contraste para leitura rápida em qualquer tela"},
+    {"nome": "alerta", "hex": "#FF6B35", "uso": "Erros de precificação, avisos de falhas comuns e bumps, laranja vibrante para captar atenção e impulsionar upsell"}
+  ],
+  "fontes": {
+    "titulo": "Poppins",
+    "corpo": "Open Sans"
+  },
+  "estilo_imagens": "Fotos realistas de brigadeiros gourmet caseiros em produção: mãos de mulheres reais (donas de casa, mães) enrolando brigadeiros brilhantes de chocolate com recheios exóticos como paçoca, limão, maracujá, em cozinhas simples e iluminadas naturalmente; embalagens elegantes prontas para venda, pilhas de doces em bandejas bonitas, close-ups apetitosos com texturas cremosas e granulado crocante, estilo clean food photography com fundo creme claro, alta saturação em tons quentes de marrom e dourado, vibe acessível e lucrativa, otimizado para mobile",
+  "mockups": ["Página de vendas com fundo creme, título em Poppins bold marrom, botão CTA laranja primária sobre pilha de brigadeiros; mockup mobile com alto contraste", "Post Instagram template: carrossel de receita passo a passo com foto real de mão enrolando brigadeiro, overlay de planilha de lucros em verde, texto Open Sans e botão 'Compre Agora' em primária"]
+}

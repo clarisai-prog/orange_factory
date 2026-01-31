@@ -1,0 +1,116 @@
+{
+  "publico_alvo": "Empreendedores iniciantes e pessoas buscando renda extra (principalmente mulheres) que desejam começar um negócio de brigadeiros gourmet com baixo investimento inicial e alta margem de lucro",
+  "promessa": "Transforme sua paixão por doces em renda extra de R$ 2.500 a R$ 5.000/mês com brigadeiros gourmet: domine 20+ receitas exclusivas, calcule preços com segurança e venda online + presencialmente",
+  "mecanismo_unico": "Metodologia prática 'Do Fogão à Venda': receitas testadas + planilha de custo + estratégia de precificação (30-50% margem) + templates de marketing digital + canais de distribuição mapeados",
+  "validacao_mercado": "FORTE",
+  "ficha_tecnica": {
+    "formato": "Guia prático em PDF + planilha interativa + grupo de comunidade",
+    "tempo_consumo": "Leitura principal 50min + aplicação prática 2-4 semanas",
+    "ativos_necessarios": [
+      "ebook_guia_completo",
+      "planilha_custo_precificacao",
+      "templates_fotos_instagram",
+      "checklist_embalagens",
+      "roteiro_videos_tiktok"
+    ]
+  },
+  "ofertas": {
+    "core": {
+      "nome": "Brigadeiro Gourmet Iniciante: Do Fogão à Primeira Venda",
+      "formato": "Guia PDF + Planilha de Custo + Acesso comunidade 30 dias",
+      "preco_sugerido": 37,
+      "objetivo": "Ensinar as bases: 8 receitas gourmet, cálculo de custo, precificação correta e primeiros passos no Instagram/WhatsApp",
+      "entregaveis_internos": [
+        "Ebook 'Guia Completo: Do Fogão à Venda' (40 páginas)",
+        "Planilha interativa de custo e precificação",
+        "Checklist de embalagens atraentes",
+        "5 templates de posts Instagram prontos",
+        "Acesso grupo Facebook 30 dias"
+      ],
+      "ativo": true
+    },
+    "bump": {
+      "nome": "Kit Embalagem Premium + Roteiros de Vídeo",
+      "formato": "Guia digital + 10 templates editáveis",
+      "preco_sugerido": 17,
+      "objetivo": "Potencializar a apresentação visual e criar conteúdo viral no TikTok/Instagram Reels para aumentar vendas imediatas",
+      "entregaveis_internos": [
+        "Guia 'Embalagens que Vendem' (design, fornecedores, custos)",
+        "10 roteiros prontos de vídeos para TikTok/Reels",
+        "Dicas de fotografia para brigadeiros",
+        "Lista de hashtags estratégicas",
+        "3 ideias de promoções para datas comemorativas"
+      ],
+      "ativo": true
+    },
+    "upsell_1": {
+      "nome": "Receitas Exclusivas Gourmet + Precificação Premium",
+      "formato": "Videocurso (5 módulos) + Planilha avançada + Comunidade 90 dias",
+      "preco_sugerido": 67,
+      "objetivo": "Dominar 20+ receitas com ingredientes premium (chocolate belga, pistache, café, paçoca) e precificar para margem de 40-50%",
+      "entregaveis_internos": [
+        "Videocurso 'Receitas Exclusivas Gourmet' (5 vídeos, 45min cada)",
+        "20 receitas detalhadas com ingredientes premium",
+        "Planilha avançada com análise de lucratividade por sabor",
+        "Guia de ingredientes importados e fornecedores",
+        "Acesso comunidade VIP 90 dias",
+        "1 consultoria individual 30min via chat"
+      ],
+      "ativo": true
+    },
+    "upsell_2": {
+      "nome": "Programa 'Brigadeiro Profissional': Escalação para R$ 5.000+/mês",
+      "formato": "Mastermind + Mentoría + Ferramentas de gestão",
+      "preco_sugerido": 297,
+      "objetivo": "Transformar renda extra em negócio escalável: parcerias B2B, eventos corporativos, kits personalizados, legalização como MEI",
+      "entregaveis_internos": [
+        "Programa 12 semanas com aulas ao vivo (2x semana)",
+        "Módulo 'Parcerias com Cafés e Restaurantes'",
+        "Módulo 'Brigadeiros para Eventos Corporativos'",
+        "Módulo 'Legalização MEI e Impostos Simplificados'",
+        "Planilha de gestão de estoque e pedidos",
+        "Acesso comunidade mastermind exclusiva",
+        "4 consultorias individuais (30min cada)",
+        "Templates de contrato para parcerias B2B"
+      ],
+      "ativo": true
+    }
+  },
+  "syllabus": [
+    {
+      "modulo": 1,
+      "titulo": "Fundamentos: Por Que Brigadeiro Gourmet é Renda Extra Lucrativa",
+      "objetivo": "Entender o mercado, identificar seu público-alvo e validar a viabilidade do negócio com dados reais de faturamento"
+    },
+    {
+      "modulo": 2,
+      "titulo": "Precificação Inteligente: Calcule Sua Margem de Lucro com Segurança",
+      "objetivo": "Dominar a planilha de custo, entender margem de 30-50%, precificar brigadeiro simples (R$ 2-5) e gourmet (R$ 3,50-7)"
+    },
+    {
+      "modulo": 3,
+      "titulo": "Embalagens que Encantan: Design, Fornecedores e Diferenciação",
+      "objetivo": "Escolher caixinhas, laços e tags personalizadas que agregam valor e justificam preço premium"
+    },
+    {
+      "modulo": 4,
+      "titulo": "Receitas Exclusivas: 20 Brigadeiros Gourmet Passo a Passo",
+      "objetivo": "Aprender receitas testadas: chocolate belga, pistache, paçoca, café, frutas vermelhas, limão-siciliano, maracujá e sabores sazonais com técnicas profissionais"
+    },
+    {
+      "modulo": 5,
+      "titulo": "Marketing Digital: Venda no Instagram, TikTok e WhatsApp",
+      "objetivo": "Criar conteúdo viral, usar Reels, fotografar produtos, construir presença digital e gerar vendas recorrentes"
+    },
+    {
+      "modulo": 6,
+      "titulo": "Canais de Distribuição: Onde e Como Vender Seus Brigadeiros",
+      "objetivo": "Mapear vendas online (Instagram Shop, WhatsApp Business), presenciais (feiras, eventos) e parcerias (cafés, restaurantes)"
+    },
+    {
+      "modulo": 7,
+      "titulo": "Kits Temáticos e Ocasiões Especiais: Aumente Seu Ticket Médio",
+      "objetivo": "Criar combos para datas comemorativas (Dia das Mães, Páscoa, Natal), eventos corporativos e presentes personalizados"
+    }
+  ]
+}

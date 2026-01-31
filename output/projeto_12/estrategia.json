@@ -1,0 +1,92 @@
+{
+  "publico_alvo": "Donas de casa, mães empreendedoras e iniciantes sem experiência que buscam renda extra rápida com brigadeiros gourmet a partir de casa, com baixo investimento inicial de R$30-50.",
+  "promessa": "Fature de R$2.000 a R$5.000 por mês vendendo brigadeiros gourmet com 20 receitas exclusivas, planilha de custos e estratégias de vendas online, sem precisar de equipamentos caros ou experiência prévia.",
+  "mecanismo_unico": "Sistema 'Brigadeiro Gourmet Rentável': receitas inovadoras + planilha automática de precificação + templates de embalagens e posts para redes sociais que transformam produção caseira em vendas recorrentes.",
+  "validacao_mercado": "FORTE",
+  "ficha_tecnica": {
+    "formato": "guia_pdf",
+    "tempo_consumo": "leitura_rapida_40min",
+    "ativos_necessarios": [
+      "ebook",
+      "planilha",
+      "templates"
+    ]
+  },
+  "ofertas": {
+    "core": {
+      "nome": "Guia Brigadeiro Gourmet Rentável",
+      "formato": "E-book PDF + Planilha de Custos",
+      "preco_sugerido": 27,
+      "objetivo": "Ensinar o passo a passo completo para produzir, precificar e vender brigadeiros gourmet como renda extra imediata.",
+      "entregaveis_internos": [
+        "E-book com fundamentos, vendas e receitas",
+        "Planilha Excel automática de custos e lucros",
+        "5 templates de posts para Instagram"
+      ],
+      "ativo": true
+    },
+    "bump": {
+      "nome": "Kit Embalagens + Sabores Extras",
+      "formato": "PDF com Moldes + 5 Receitas Bônus",
+      "preco_sugerido": 17,
+      "objetivo": "Aumentar o valor percebido dos brigadeiros com embalagens profissionais e sabores inovadores para cobrar mais por unidade.",
+      "entregaveis_internos": [
+        "10 moldes editáveis de caixas e tags",
+        "Receitas bônus: pistache, paçoca, café gourmet",
+        "Guia de montagem de kits para presentes"
+      ],
+      "ativo": true
+    },
+    "upsell_1": {
+      "nome": "Mentoria Vendas Online Brigadeiro",
+      "formato": "Vídeos + Grupo VIP WhatsApp",
+      "preco_sugerido": 47,
+      "objetivo": "Implementar estratégias de redes sociais e parcerias para faturar R$5k/mês com divulgação orgânica e anúncios simples.",
+      "entregaveis_internos": [
+        "5 vídeos aulas de marketing (Reels, WhatsApp Business)",
+        "Templates de cardápios digitais",
+        "Acesso por 30 dias a grupo de suporte com dicas semanais"
+      ],
+      "ativo": true
+    },
+    "upsell_2": {
+      "nome": "Clube Brigadeiro Pro (Mensal)",
+      "formato": "Assinatura com Novas Receitas",
+      "preco_sugerido": 97,
+      "objetivo": "Receber mensalmente receitas exclusivas, atualizações de tendências e suporte para escalar para MEI e eventos.",
+      "entregaveis_internos": [
+        "2 receitas novas/mês",
+        "Atualizações de planilhas sazonais",
+        "Aulas ao vivo trimestrais"
+      ],
+      "ativo": false
+    }
+  },
+  "syllabus": [
+    {
+      "modulo": 1,
+      "titulo": "Fundamentos do Brigadeiro Gourmet",
+      "objetivo": "Entender o que diferencia brigadeiro gourmet do tradicional, custos iniciais (R$30-50) e equipamentos essenciais para começar em casa."
+    },
+    {
+      "modulo": 2,
+      "titulo": "Precificação e Planilha de Lucros",
+      "objetivo": "Aprender a calcular custos exatos, definir preços (R$3-7/unidade) com margem de 50-70% e usar planilha automática para maximizar lucros."
+    },
+    {
+      "modulo": 3,
+      "titulo": "Embalagens e Apresentação Profissional",
+      "objetivo": "Criar embalagens atrativas com templates para caixas, tags e kits que elevam o valor percebido e facilitam vendas como presentes."
+    },
+    {
+      "modulo": 4,
+      "titulo": "Receitas Exclusivas Brigadeiro Gourmet",
+      "objetivo": "Dominar 20 receitas completas com sabores inovadores (pistache, ovomaltine, pimenta, frutas vermelhas, etc.) incluindo ingredientes, passos e dicas de cremosidade."
+    },
+    {
+      "modulo": 5,
+      "titulo": "Estratégias de Vendas e Renda Extra",
+      "objetivo": "Vender via Instagram, WhatsApp e feiras com posts prontos, combos promocionais e parcerias para faturar R$2k-5k/mês."
+    }
+  ]
+}

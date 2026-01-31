@@ -1,0 +1,92 @@
+{
+  "publico_alvo": "Donas de casa, mães empreendedoras e iniciantes sem experiência que buscam renda extra rápida com brigadeiros gourmet em casa, com baixo investimento inicial.",
+  "promessa": "Aprenda a faturar R$2.000 a R$5.000/mês vendendo brigadeiros gourmet com 20 receitas exclusivas, planilhas de custo e estratégias de vendas nas redes sociais.",
+  "mecanismo_unico": "Método 'Gourmet Lucrativo': receitas premium + planilha de custos automatizada + funil de vendas WhatsApp para encomendas semanais recorrentes.",
+  "validacao_mercado": "FORTE",
+  "ficha_tecnica": {
+    "formato": "guia_pdf",
+    "tempo_consumo": "leitura_rapida_40min",
+    "ativos_necessarios": [
+      "ebook",
+      "planilha",
+      "templates_embalagens"
+    ]
+  },
+  "ofertas": {
+    "core": {
+      "nome": "Guia Brigadeiro Gourmet Lucrativo",
+      "formato": "E-book PDF + Planilha de Custos",
+      "preco_sugerido": 27,
+      "objetivo": "Ensinar do zero a produzir, precificar e vender brigadeiros gourmet para renda extra imediata.",
+      "entregaveis_internos": [
+        "E-book com fundamentos e estratégias",
+        "Planilha Excel de custos e lucros",
+        "5 templates de cardápios WhatsApp"
+      ],
+      "ativo": true
+    },
+    "bump": {
+      "nome": "Kit Embalagens Premium + 5 Receitas Bônus",
+      "formato": "PDF Templates + Vídeos Rápidos",
+      "preco_sugerido": 17,
+      "objetivo": "Aumentar ticket médio com embalagens que justificam preço gourmet e mais sabores para testar vendas.",
+      "entregaveis_internos": [
+        "10 moldes editáveis de caixas e tags",
+        "5 receitas exclusivas extras",
+        "Guia de fotos para Instagram"
+      ],
+      "ativo": true
+    },
+    "upsell_1": {
+      "nome": "Mentoria Vendas nas Redes + Grupo VIP",
+      "formato": "Vídeos + Acesso Grupo Telegram",
+      "preco_sugerido": 47,
+      "objetivo": "Implementar divulgação em Instagram e WhatsApp para faturar R$2k/mês em 30 dias com parcerias locais.",
+      "entregaveis_internos": [
+        "5 vídeos de Reels virais prontos",
+        "Script de vendas WhatsApp",
+        "Acesso grupo VIP 30 dias"
+      ],
+      "ativo": true
+    },
+    "upsell_2": {
+      "nome": "Curso Escala Brigadeiro Pro",
+      "formato": "Curso Vídeo + Planilha Avançada",
+      "preco_sugerido": 197,
+      "objetivo": "Escalar para MEI, eventos e R$5k+/mês com produção em massa e fornecedores exclusivos.",
+      "entregaveis_internos": [
+        "Módulos vídeo produção em escala",
+        "Planilha MEI e fornecedores",
+        "Templates contratos eventos"
+      ],
+      "ativo": true
+    }
+  },
+  "syllabus": [
+    {
+      "modulo": 1,
+      "titulo": "Fundamentos do Brigadeiro Gourmet",
+      "objetivo": "Entender o que diferencia brigadeiro gourmet, custos iniciais (R$30-50) e equipamentos essenciais para começar em casa."
+    },
+    {
+      "modulo": 2,
+      "titulo": "Precificação e Planilha de Lucros",
+      "objetivo": "Calcular custos por unidade (R$2-5 venda), margens de 50%+ e precificar caixas para maximizar lucro."
+    },
+    {
+      "modulo": 3,
+      "titulo": "Embalagens e Apresentação Premium",
+      "objetivo": "Criar embalagens atraentes com templates para transformar produto comum em gourmet e aumentar valor percebido."
+    },
+    {
+      "modulo": 4,
+      "titulo": "Receitas Exclusivas Gourmet",
+      "objetivo": "Dominar 20 receitas completas com sabores inovadores (pistache, ovomaltine, churros, paçoca, frutas vermelhas) e técnicas infalíveis."
+    },
+    {
+      "modulo": 5,
+      "titulo": "Estratégias de Vendas e Divulgação",
+      "objetivo": "Vender via WhatsApp, Instagram Reels, feiras e parcerias, com scripts para encomendas recorrentes e R$2k/mês."
+    }
+  ]
+}

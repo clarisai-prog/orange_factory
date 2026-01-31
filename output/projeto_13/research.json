@@ -1,0 +1,32 @@
+{
+  "concorrentes": [
+    {"nome": "Mundo dos Doces", "promessa": "Curso com mais de 30 receitas de brigadeiro gourmet, bônus como planilhas de custo e moldes de caixas para faturar mais de R$5.000 mensais como renda extra.", "url": "https://www.terra.com.br/noticias/empreendedoras-faturam-vendendo-brigadeiro-gourmet-do-curso-mundo-dos-doces,a942079da63d563fc6c7ddb62767dee4bcnc5j7i.html"},
+    {"nome": "E-book Brigadeiro Gourmet (YouTube)", "promessa": "30 receitas selecionadas de brigadeiros gourmet com dicas de vendas para renda extra lucrativa sem necessidade de curso formal.", "url": "https://www.youtube.com/watch?v=9ZtLhfTSfz4"},
+    {"nome": "Hora de Renda (YouTube)", "promessa": "Receitas práticas de brigadeiros gourmet como beijinho e leite ninho, produzindo até 44 unidades com custo baixo e lucro alto por caixa.", "url": "https://www.youtube.com/watch?v=ntPTTV6jvM4"}
+  ],
+  "precos": {
+    "ticket_entrada": "R$2,00 a R$5,00 por unidade; investimento inicial R$30,00 a R$50,00 para 30-50 unidades",
+    "faixa_media": "R$10,00 por caixinha de 10 unidades (lucro de R$57,84 em R$100,00 de vendas)",
+    "ofertas_premium": "DADO NÃO ENCONTRADO"
+  },
+  "dores": [
+    "Baixo investimento inicial e falta de legalização para volumes maiores (recomendado MEI)",
+    "Dificuldade em se destacar em um mercado saturado com alta demanda constante",
+    "Precificação e cálculo de custos para manter margens de lucro significativas",
+    "Acesso a ingredientes de alta qualidade para justificar valor agregado em gourmet",
+    "Estratégias de vendas e divulgação em redes sociais, feiras e eventos para conquistar clientes"
+  ],
+  "oportunidades": [
+    "Diversificação de sabores criativos e inusitados (ex: ovomaltine, pistache, churros) para públicos específicos e ocasiões especiais",
+    "Foco em brigadeiros gourmet como presentes econômicos em tempos de crise, com embalagens premium",
+    "Uso de redes sociais e plataformas online para vendas unitárias ou caixas, além de pontos físicos como escolas e escritórios",
+    "Baixo custo de produção com alto valor agregado para atrair consumidores dispostos a pagar mais",
+    "Transformar renda extra em negócio fixo com planilhas de custo e técnicas de produção escalável"
+  ],
+  "fontes": [
+    "https://www.terra.com.br/noticias/empreendedoras-faturam-vendendo-brigadeiro-gourmet-do-curso-mundo-dos-doces,a942079da63d563fc6c7ddb62767dee4bcnc5j7i.html",
+    "https://meutudo.com.br/blog/brigadeiro-para-vender/",
+    "https://www.youtube.com/watch?v=9ZtLhfTSfz4",
+    "https://www.youtube.com/watch?v=ntPTTV6jvM4"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "cores": [
+    {"nome": "primaria", "hex": "#D4A574", "uso": "Brigadeiros gourmet, botões CTA, destaques principais - evoca chocolate e doçura acolhedora"},
+    {"nome": "secundaria", "hex": "#F8D7A0", "uso": "Detalhes decorativos, fundos de cards, ícones - tons cremosos para sensação de luxo acessível"},
+    {"nome": "fundo", "hex": "#FFF8F0", "uso": "Fundos de páginas e seções - off-white quente para legibilidade mobile e sensação caseira"},
+    {"nome": "texto", "hex": "#4A2C2A", "uso": "Títulos e corpo de texto - marrom escuro alto contraste (AA mobile) para conversão"},
+    {"nome": "alerta", "hex": "#E67E22", "uso": "Urgência em ofertas limitadas, botões de compra - laranja apetitoso para ação imediata"}
+  ],
+  "fontes": {
+    "titulo": "Poppins",
+    "corpo": "Open Sans"
+  },
+  "estilo_imagens": "Fotos realistas de brigadeiros gourmet sendo preparados em cozinhas caseiras iluminadas, mãos femininas embalando doces com carinho, mesas de vendas presenciais aconchegantes, telas de celular com posts Instagram de brigadeiros brilhantes e apetitosos, estilo lifestyle empreendedora iniciante sorridente com filhos ao fundo, cores quentes douradas e marrons, alta resolução, foco em texturas cremosas de chocolate, iluminação natural suave, composição clean para mobile, vibe acessível e lucrativa",
+  "mockups": ["Página de vendas com herói brigadeiro gourmet em fundo off-white, CTA laranja 'Comprar por R$37'", "Post Instagram template com receita rápida, bordas cremosas e texto Poppins bold", "Ebook capa com pilha de brigadeiros, título em Poppins grande e subtítulo Open Sans", "Planilha screenshot em mockup laptop/mobile com cores da paleta destacando lucros"]
+}

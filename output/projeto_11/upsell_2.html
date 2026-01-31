@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upsell Final - Acesso Vitalício por R$27</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cor-primaria: #D4A574;
+      --cor-secundaria: #F8D7A0;
+      --cor-fundo: #FFF8F0;
+      --cor-texto: #4A2C2A;
+      --cor-alerta: #E67E22;
+    }
+    body { 
+      font-family: 'Open Sans', sans-serif; 
+      background-color: var(--cor-fundo);
+      color: var(--cor-texto);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+    }
+    h1, h2, h3 { 
+      font-family: 'Poppins', sans-serif; 
+      font-weight: 700;
+    }
+    .btn-comprar {
+      background: linear-gradient(135deg, var(--cor-alerta), var(--cor-primaria));
+      color: white !important;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      font-size: 1.2rem;
+      padding: 1rem 2rem;
+      border-radius: 12px;
+      border: none;
+      box-shadow: 0 8px 25px rgba(230, 126, 34, 0.3);
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+      text-align: center;
+      min-height: 56px;
+      width: 100%;
+      max-width: 300px;
+    }
+    .btn-comprar:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 35px rgba(230, 126, 34, 0.4);
+    }
+    .container { max-width: 400px; margin: 0 auto; padding: 1.5rem; }
+    @media (min-width: 768px) { .container { max-width: 500px; padding: 2rem; } }
+    .hero-section { text-align: center; padding: 2rem 1rem; background: linear-gradient(135deg, var(--cor-secundaria), var(--cor-fundo)); border-radius: 20px; margin-bottom: 2rem; }
+    .valor-antigo { text-decoration: line-through; color: #888; font-size: 1.1rem; }
+    .valor-novo { font-size: 2rem; font-weight: 700; color: var(--cor-alerta); }
+    .beneficios { background: white; border-radius: 16px; padding: 1.5rem; margin-bottom: 1.5rem; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+    .beneficio-item { display: flex; align-items: flex-start; gap: 0.75rem; margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid #f0f0f0; }
+    .beneficio-item:last-child { border-bottom: none; margin-bottom: 0; }
+    .icone { width: 24px; height: 24px; background: var(--cor-primaria); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 0.9rem; flex-shrink: 0; }
+    .urgencia { background: linear-gradient(135deg, var(--cor-alerta), #f39c12); color: white; padding: 1rem; border-radius: 12px; text-align: center; margin: 1.5rem 0; }
+    .garantia { background: var(--cor-secundaria); padding: 1rem; border-radius: 12px; text-align: center; border-left: 5px solid var(--cor-primaria); }
+    .prova-social { background: white; border-radius: 16px; padding: 1.5rem; margin: 1.5rem 0; text-align: center; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+    .preco-final { background: linear-gradient(135deg, var(--cor-primaria), var(--cor-alerta)); color: white; padding: 2rem 1rem; border-radius: 20px; text-align: center; margin-top: 2rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <h1 style="font-size: clamp(1.5rem, 5vw, 2.2rem); margin-bottom: 1rem; color: var(--cor-texto);">
+        <strong>Upsell Final: Acesso Vitalício à Comunidade + Suporte VIP – Por Apenas R$ 27 (Valor R$ 97)!</strong>
+      </h1>
+      <p style="font-size: 1.1rem; margin-bottom: 1.5rem; color: var(--cor-texto);">
+        <em>Garanta rede de alunas faturando + mentorias mensais. <strong>Mais de 500 ativas – transforme contatos em vendas recorrentes!</em></strong>
+      </p>
+    </section>
+
+    <!-- Benefícios -->
+    <section class="beneficios">
+      <div class="beneficio-item">
+        <div class="icone">✓</div>
+        <div>
+          <h3 style="font-family: 'Poppins', sans-serif; font-weight: 600; margin: 0 0 0.25rem 0; color: var(--cor-texto);">Acesso ilimitado grupo Facebook</h3>
+          <p style="margin: 0; font-size: 0.95rem;">Dicas diárias, parcerias e encomendas.</p>
+        </div>
+      </div>
+      <div class="beneficio-item">
+        <div class="icone">★</div>
+        <div>
+          <h3 style="font-family: 'Poppins', sans-serif; font-weight: 600; margin: 0 0 0.25rem 0; color: var(--cor-texto);">Suporte VIP</h3>
+          <p style="margin: 0; font-size: 0.95rem;">Respostas prioritárias + lives precificação.</p>
+        </div>
+      </div>
+      <div class="beneficio-item">
+        <div class="icone">↻</div>
+        <div>
+          <h3 style="font-family: 'Poppins', sans-serif; font-weight: 600; margin: 0 0 0.25rem 0; color: var(--cor-texto);">Atualizações grátis</h3>
+          <p style="margin: 0; font-size: 0.95rem;">Novas receitas e tendências 2026.</p>
+        </div>
+      </div>
+      <div class="beneficio-item">
+        <div class="icone">⚡</div>
+        <div>
+          <h3 style="font-family: 'Poppins', sans-serif; font-weight: 600; margin: 0 0 0.25rem 0; color: var(--cor-texto);">Oferta escassa</h3>
+          <p style="margin: 0; font-size: 0.95rem;">Vagas limitadas para mantê-la exclusiva.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Urgência -->
+    <div class="urgencia">
+      <strong style="font-family: 'Poppins', sans-serif; font-size: 1.1rem;"><strong>Garantia 7 dias</strong>. <strong>Prova</strong>: "Minha rede dobrou vendas!" – Maria, SP.</strong>
+    </div>
+
+    <!-- CTA Principal -->
+    <div style="text-align: center; margin: 2rem 0;">
+      <a href="#" class="btn-comprar">
+        <strong>Sim, Acesso Vitalício por R$27!</strong>
+      </a>
+    </div>
+
+    <!-- Preço Final -->
+    <div class="preco-final">
+      <h2 style="font-family: 'Poppins', sans-serif; font-size: 1.5rem; margin: 0 0 0.5rem 0;">
+        <span class="valor-antigo">Valor R$97</span><br>
+        <span class="valor-novo">APENAS R$27</span>
+      </h2>
+      <p style="margin: 0; font-size: 1rem; opacity: 0.95;">Acesso vitalício liberado imediatamente!</p>
+    </div>
+  </div>
+</body>
+</html>

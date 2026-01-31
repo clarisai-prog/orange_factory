@@ -1,0 +1,30 @@
+{
+  "concorrentes": [
+    {"nome": "Mundo dos Doces", "promessa": "Curso online com mais de 30 receitas de brigadeiro gourmet, bônus como moldes de caixas e planilha de custo, para faturar mais de R$5.000 mensais como renda extra ou principal", "url": "http://www.mundodosdoces.com"},
+    {"nome": "E-book de Brigadeiro Gourmet (YouTube)", "promessa": "E-book com 30 a 50 receitas de brigadeiro gourmet, dicas de vendas e planilha de custos para renda extra lucrativa sem necessidade de curso formal", "url": "https://www.youtube.com/watch?v=9ZtLhfTSfz4"}
+  ],
+  "precos": {
+    "ticket_entrada": "R$2,00 a R$5,00 por unidade (custo inicial R$30,00 para 30-50 unidades)",
+    "faixa_media": "DADO NÃO ENCONTRADO",
+    "ofertas_premium": "DADO NÃO ENCONTRADO"
+  },
+  "dores": [
+    "Falta de capital inicial para comprar ingredientes e começar (solução sugerida: antecipação FGTS)",
+    "Dificuldade em precificar e calcular custos sem planilhas ou conhecimento",
+    "Concorrência alta em mercados saturados como festas e eventos",
+    "Necessidade de legalização como MEI para volumes maiores",
+    "Desafio em se destacar sem sabores inovadores ou embalagens atrativas"
+  ],
+  "oportunidades": [
+    "Foco em sabores gourmet inovadores (ex: pistache, ovomaltine, pimenta) para maior valor agregado e apelo em presentes e ocasiões especiais",
+    "Uso de redes sociais e vendas online para alcançar público além de locais físicos como escolas e feiras",
+    "Baixo investimento inicial (R$30-50) permite entrada rápida como renda extra em tempos de crise",
+    "Diversificação para públicos variados, incluindo noivas e consumo diário",
+    "Parcerias com eventos e escritórios para demanda constante"
+  ],
+  "fontes": [
+    "https://www.terra.com.br/noticias/empreendedoras-faturam-vendendo-brigadeiro-gourmet-do-curso-mundo-dos-doces,a942079da63d563fc6c7ddb62767dee4bcnc5j7i.html",
+    "https://meutudo.com.br/blog/brigadeiro-para-vender/",
+    "https://www.youtube.com/watch?v=9ZtLhfTSfz4"
+  ]
+}

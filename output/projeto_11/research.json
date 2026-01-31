@@ -1,0 +1,46 @@
+```json
+{
+  "concorrentes": [
+    {
+      "nome": "Mundo dos Doces",
+      "promessa": "Curso de Brigadeiro Gourmet com 30+ receitas, moldes de caixas e planilha de custo",
+      "url": "DADO NÃO ENCONTRADO"
+    },
+    {
+      "nome": "DADO NÃO ENCONTRADO",
+      "promessa": "DADO NÃO ENCONTRADO",
+      "url": "DADO NÃO ENCONTRADO"
+    },
+    {
+      "nome": "DADO NÃO ENCONTRADO",
+      "promessa": "DADO NÃO ENCONTRADO",
+      "url": "DADO NÃO ENCONTRADO"
+    }
+  ],
+  "precos": {
+    "ticket_entrada": "R$ 2,00 a R$ 5,00 por unidade (brigadeiro simples)",
+    "faixa_media": "R$ 10,00 por caixa com 10 unidades (brigadeiro gourmet); Custo de produção: R$ 42,16 por caixa",
+    "ofertas_premium": "Brigadeiros gourmet com ingredientes importados (chocolate belga, pistache, ovomaltine); Margem de lucro estimada: R$ 57,84 por caixa (venda R$ 100,00)"
+  },
+  "dores": [
+    "Falta de conhecimento técnico sobre receitas e técnicas de preparo de brigadeiro gourmet",
+    "Dificuldade em precificar corretamente e calcular margem de lucro",
+    "Desafio em se destacar no mercado saturado de brigadeiros simples",
+    "Incerteza sobre canais de distribuição e pontos de venda (escolas, escritórios, feiras, online)",
+    "Necessidade de legalização como MEI para vender em maior volume, gerando burocracia e custos adicionais"
+  ],
+  "oportunidades": [
+    "Criar linha premium com ingredientes importados (chocolate belga, confeitos gourmet) para justificar preço superior",
+    "Desenvolver sabores inovadores e sazonais (churros, pimenta, especiarias) diferenciados dos concorrentes",
+    "Focar em ocasiões especiais (presentes, lembranças, eventos corporativos) onde clientes pagam mais por diferenciação",
+    "Construir presença em redes sociais e plataformas online para alcançar público além de pontos físicos",
+    "Oferecer kits ou caixas personalizadas para empresas e eventos, agregando valor ao produto base"
+  ],
+  "fontes": [
+    "https://www.terra.com.br/noticias/empreendedoras-faturam-vendendo-brigadeiro-gourmet-do-curso-mundo-dos-doces,a942079da63d563fc6c7ddb62767dee4bcnc5j7i.html",
+    "https://meutudo.com.br/blog/brigadeiro-para-vender/",
+    "https://www.youtube.com/watch?v=9ZtLhfTSfz4",
+    "https://www.youtube.com/watch?v=ntPTTV6jvM4"
+  ]
+}
+```
